@@ -90,4 +90,4 @@ This is a practice tool, not a sandbox. It really runs the file you give it,
 so only check code you trust. The problems are simple practice exercises and
 are not taken from any course.
 
-Made by Vyom Patel in December 2026, with help from an AI assistant.
+Made by Vyom Patel in December 2026.
